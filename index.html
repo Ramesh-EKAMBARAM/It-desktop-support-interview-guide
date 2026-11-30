@@ -1,1 +1,109 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical study guide for EUC and IT Desktop Support Level 1 interviews, with common questions, troubleshooting steps, and sample answers.">
+  <title>IT Desktop Support (L1) Interview Guide</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #596579; --brand: #1456a0; --brand-dark: #103f76; --surface: #fff; --canvas: #f3f6fb; --line: #dce4ef; --accent: #e8f1ff; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: var(--brand); }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #f4b400; outline-offset: 3px; }
+    .hero { background: linear-gradient(135deg, #103f76, #1976c9); color: #fff; padding: 3.5rem 1.25rem; }
+    .hero-inner, main, footer { width: min(100% - 2rem, 960px); margin-inline: auto; }
+    .hero h1 { max-width: 760px; margin: 0 0 .75rem; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.12; }
+    .hero p { max-width: 720px; margin: 0; color: #e7f1ff; font-size: 1.1rem; }
+    nav { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+    nav a { color: #fff; text-decoration: none; border: 1px solid #ffffff80; border-radius: 999px; padding: .35rem .75rem; font-size: .92rem; }
+    nav a:hover { background: #ffffff20; }
+    main { padding-block: 2rem 3rem; }
+    section { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: clamp(1.1rem, 3vw, 1.7rem); margin-bottom: 1.25rem; box-shadow: 0 4px 16px #17203308; }
+    h2 { margin: 0 0 .8rem; color: var(--brand-dark); font-size: 1.55rem; }
+    h3 { margin: 1.2rem 0 .35rem; font-size: 1.08rem; }
+    p { margin: .45rem 0; }
+    ul, ol { padding-left: 1.35rem; }
+    li + li { margin-top: .35rem; }
+    .intro { background: var(--accent); border-left: 4px solid var(--brand); padding: .8rem 1rem; border-radius: 6px; }
+    .qa { border-top: 1px solid var(--line); padding: .8rem 0; }
+    .qa:first-of-type { border-top: 0; }
+    .qa h3 { margin-top: 0; }
+    .label { font-weight: 700; }
+    code { background: #eef2f8; padding: .1rem .35rem; border-radius: 4px; }
+    .checklist { columns: 2; column-gap: 2rem; }
+    .checklist li { break-inside: avoid; }
+    footer { color: var(--muted); padding: 0 0 2rem; font-size: .92rem; }
+    @media (max-width: 600px) { .checklist { columns: 1; } .hero { padding-block: 2.5rem; } }
+    @media print { body { background: white; } .hero { background: white; color: var(--ink); padding: 1rem 0; } .hero p { color: var(--muted); } nav { display: none; } section { box-shadow: none; break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>IT Desktop Support (L1) Interview Guide</h1>
+      <p>A practical preparation guide for EUC and service desk candidates: core concepts, structured troubleshooting, common interview questions, and sample answers.</p>
+      <nav aria-label="Guide sections">
+        <a href="#approach">Approach</a><a href="#fundamentals">Fundamentals</a><a href="#windows">Windows</a><a href="#networking">Networking</a><a href="#identity">Identity &amp; M365</a><a href="#scenarios">Scenarios</a><a href="#behavioral">Behavioral</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="approach">
+      <h2>A reliable troubleshooting approach</h2>
+      <p class="intro">For most support questions, explain your process—not just the command or fix. Keep the user informed, protect their data, and follow your organization’s security and escalation procedures.</p>
+      <ol>
+        <li><strong>Clarify and assess:</strong> Ask what changed, when it started, who is affected, and whether there is a business impact or urgent deadline.</li>
+        <li><strong>Gather evidence:</strong> Record the exact error, device/user details, connectivity, recent changes, and steps already attempted.</li>
+        <li><strong>Check the basics safely:</strong> Confirm power, cables, volume, Wi-Fi, account status, and whether the issue is isolated or widespread.</li>
+        <li><strong>Test one hypothesis at a time:</strong> Use approved tools, make the smallest safe change, and verify the result with the user.</li>
+        <li><strong>Document and close or escalate:</strong> Record impact, findings, actions, outcome, and next steps. Escalate with useful evidence when permissions or expertise are needed.</li>
+      </ol>
+    </section>
+    <section id="fundamentals">
+      <h2>Service desk fundamentals</h2>
+      <div class="qa"><h3>What is the difference between an incident and a service request?</h3><p><span class="label">Sample answer:</span> An incident is an unplanned interruption or reduction in service, such as a laptop that cannot connect to the network. A service request is a standard user request, such as asking for approved software or access. I would categorize and prioritize each according to the support process.</p></div>
+      <div class="qa"><h3>How do you prioritize tickets?</h3><p><span class="label">Sample answer:</span> I consider impact and urgency together: how many people or business functions are affected, whether a critical service is down, and how time-sensitive the work is. I follow the team’s priority matrix, communicate expectations, and update priority if new information changes the impact.</p></div>
+      <div class="qa"><h3>What should a good ticket note include?</h3><p>Clear symptoms, affected user/device, start time, business impact, exact error messages, troubleshooting performed and results, relevant approvals, and the next owner or agreed follow-up. Notes should be factual and avoid recording passwords or unnecessary sensitive information.</p></div>
+      <div class="qa"><h3>How do you handle a frustrated user?</h3><p><span class="label">Sample answer:</span> I listen without interrupting, acknowledge the impact, and ask focused questions. I explain what I am checking and give a realistic update time. I stay respectful, avoid blame, and make sure the ticket has a clear next step even if it needs escalation.</p></div>
+    </section>
+    <section id="windows">
+      <h2>Windows and endpoint support</h2>
+      <div class="qa"><h3>A user cannot sign in to Windows. What do you check?</h3><p>Confirm the exact message and whether the user can sign in elsewhere. Check keyboard layout, Caps Lock, network availability if sign-in depends on domain connectivity, account lockout or expiry using approved admin tools, and whether other users are affected. Never ask the user to disclose their password. Follow identity-verification and reset procedures.</p></div>
+      <div class="qa"><h3>A computer is running slowly. How would you troubleshoot?</h3><p>Ask when the slowdown occurs and whether it is new. Check Task Manager for CPU, memory, disk, and unusual processes; confirm available disk space; review recent updates or application changes; and check endpoint health using approved tools. Avoid disabling security software. Reboot only after saving work and coordinating with the user.</p></div>
+      <div class="qa"><h3>What is Safe Mode used for?</h3><p>Safe Mode starts Windows with a limited set of drivers and services. It can help determine whether a startup application or nonessential driver is contributing to a problem. It is a diagnostic step, not a general-purpose fix; use it only when appropriate and follow recovery procedures.</p></div>
+      <div class="qa"><h3>What is the difference between a restart and shutting down?</h3><p>A restart closes the current Windows session and starts the operating system again. On systems with Fast Startup enabled, Shut down may preserve some kernel state for a faster next startup, so a restart can be useful when troubleshooting certain system issues.</p></div>
+      <div class="qa"><h3>How would you troubleshoot a printer that will not print?</h3><p>Check power, connection, paper, toner, display errors, and whether the issue affects one user or everyone. Confirm the selected printer and queue, clear a stuck job if authorized, and test with a simple page. Check the correct driver and network reachability; escalate shared print-server issues with the printer name and error details.</p></div>
+    </section>
+    <section id="networking">
+      <h2>Networking basics</h2>
+      <div class="qa"><h3>What is the difference between an IP address, DNS, and DHCP?</h3><p>An IP address identifies a device on an IP network. DNS translates names such as an internal server name into IP addresses. DHCP automatically leases network settings—including an IP address, gateway, and often DNS servers—to clients.</p></div>
+      <div class="qa"><h3>A user says the internet is down. What do you do first?</h3><p>Find out whether it is one device, one location, or multiple users. Check Wi-Fi or Ethernet status, airplane mode, and whether internal resources work. Confirm the device has valid network settings. Use approved diagnostics such as checking the gateway and name resolution, then report widespread impact promptly rather than making unapproved network changes.</p></div>
+      <div class="qa"><h3>What do <code>ping</code>, <code>ipconfig</code>, and <code>nslookup</code> help you check?</h3><p><code>ping</code> tests basic reachability and response time when ICMP is permitted. <code>ipconfig</code> displays Windows network configuration and can help identify an address or gateway problem. <code>nslookup</code> queries DNS to help troubleshoot name resolution. Results must be interpreted in context; a failed ping alone does not prove a host is down.</p></div>
+      <div class="qa"><h3>What does a 169.254.x.x IPv4 address usually indicate?</h3><p>It is typically a link-local address that Windows assigns when it cannot obtain an IPv4 lease from DHCP. Check the physical or Wi-Fi connection, VLAN or access context where relevant, and DHCP service health through the appropriate team and tools.</p></div>
+    </section>
+    <section id="identity">
+      <h2>Accounts, Active Directory, and Microsoft 365</h2>
+      <div class="qa"><h3>What is Active Directory used for?</h3><p>Active Directory Domain Services centrally manages identities and resources in a Windows domain. It supports authentication and directory-based administration, including users, computers, and groups. Access should be granted through approved groups and least-privilege processes.</p></div>
+      <div class="qa"><h3>A user cannot access a shared folder. What do you check?</h3><p>Confirm the exact path and error, whether the user is on the expected network or VPN, and whether others can access it. Verify the user’s approved group membership and permissions through authorized tools. Allow for policy or sign-in refresh where applicable, then escalate with the path, user, timestamp, and tests performed. Do not bypass access controls.</p></div>
+      <div class="qa"><h3>How would you troubleshoot Outlook not receiving email?</h3><p>Check whether Outlook is online, whether webmail works, and whether the issue affects one mailbox or many. Review connectivity, mailbox storage or service notifications using approved tools, and any visible send/receive errors. Avoid deleting profiles or data files before checking impact and following the organization’s guidance.</p></div>
+      <div class="qa"><h3>What is MFA, and what should you do if a user reports an unexpected prompt?</h3><p>Multi-factor authentication requires more than one type of proof to verify an identity. An unexpected prompt may indicate a mistaken sign-in or an attempted account compromise. Tell the user not to approve it, verify the report through the approved security process, and escalate promptly. Never request or share one-time codes.</p></div>
+    </section>
+    <section id="scenarios">
+      <h2>Scenario questions</h2>
+      <div class="qa"><h3>A laptop was lost. What is your response?</h3><p>Gather when and where it was last seen and whether it may contain company data. Report it immediately through the organization’s lost-device and security process so authorized teams can assess containment actions. Do not attempt to track, wipe, or access the device outside approved tools and authorization. Document the report and keep the user informed.</p></div>
+      <div class="qa"><h3>A user asks you to install unapproved software. What do you say?</h3><p>I would explain that software must go through the organization’s approval and security process. I would capture the business need, point them to the approved request route, and offer an approved alternative if one exists. I would not bypass endpoint controls.</p></div>
+      <div class="qa"><h3>You cannot resolve an issue at L1. How do you escalate?</h3><p>Document the impact, scope, timeline, environment, exact symptoms, error text, relevant logs or screenshots handled securely, and tests and results. Route it to the correct team, state what action is needed, set expectations with the user, and remain accountable for communication according to the support process.</p></div>
+    </section>
+    <section id="behavioral">
+      <h2>Behavioral questions and interview tips</h2>
+      <div class="qa"><h3>Tell me about a time you solved a difficult technical problem.</h3><p>Use the STAR structure: <strong>Situation</strong> (context), <strong>Task</strong> (your responsibility), <strong>Action</strong> (the steps you personally took), and <strong>Result</strong> (the outcome and what you learned). Be specific and do not claim work you did not perform.</p></div>
+      <div class="qa"><h3>How do you keep your technical knowledge current?</h3><p>Describe credible learning habits: vendor documentation, internal knowledge bases, supervised practice labs, and lessons from resolved tickets. Explain how you validate information before applying it in a production environment.</p></div>
+      <h3>Before the interview</h3>
+      <ul class="checklist"><li>Prepare two or three truthful STAR examples.</li><li>Review Windows, networking, identity, and Microsoft 365 basics.</li><li>Practice explaining technical topics in plain language.</li><li>Show customer empathy, clear communication, and ownership.</li><li>Emphasize security, privacy, and least privilege.</li><li>Be honest about what you know and how you would find out.</li></ul>
+    </section>
+  </main>
+  <footer><p>Study guide for interview preparation. Procedures, permissions, and tools vary by organization; always follow your employer’s policies and approved support processes.</p></footer>
+</body>
+</html>
